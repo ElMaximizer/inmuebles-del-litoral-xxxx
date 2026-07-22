@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #f6f8fc 0%, #ffffff 100%);
+    color: #2c3e50;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+header {
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 24px;
+    padding: 20px 24px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(44, 62, 80, 0.08);
+}
+
+header h1 {
+    font-size: clamp(1.8rem, 2.2vw, 2.6rem);
+    margin-bottom: 12px;
+}
+
+header ul {
+    display: inline-flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+header a {
+    color: #2476ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+}
+
+.contact-card {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(44, 62, 80, 0.08);
+    margin: 0 auto 28px;
+    padding: 32px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 16px;
+    text-align: left;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d3dae3;
+    border-radius: 14px;
+    background: #f7f9fc;
+    color: #2c3e50;
+    font-size: 0.98rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #2476ff;
+    box-shadow: 0 0 0 4px rgba(36, 118, 255, 0.12);
+    background: #ffffff;
+}
+
+.contact-form button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 14px;
+    background: #2476ff;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+    background: #225eda;
+    transform: translateY(-1px);
+}
+
+footer {
+    width: 100%;
+    max-width: 900px;
+    padding: 18px 24px;
+    background: transparent;
+    color: #556073;
+}
+
